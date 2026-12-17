@@ -1,0 +1,60 @@
+.marquee {
+  overflow: hidden;
+  border-block: 2px solid var(--noche);
+  padding-block: 0.7rem;
+}
+
+.rojo {
+  background: var(--vasito);
+  color: var(--crema);
+}
+
+.amarillo {
+  background: var(--smiley);
+  color: var(--tinta);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: correr 38s linear infinite;
+}
+
+.reverse .track {
+  animation-direction: reverse;
+}
+
+.row {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding-right: 1.25rem;
+  font-family: var(--f-cartel);
+  font-weight: 900;
+  font-size: clamp(1.4rem, 1rem + 1.6vw, 2.25rem);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.sep {
+  width: 0.9em;
+  height: 0.9em;
+  flex-shrink: 0;
+}
+
+.marquee:hover .track {
+  animation-play-state: paused;
+}
+
+@keyframes correr {
+  to {
+    transform: translateX(-50%);
+  }
+}

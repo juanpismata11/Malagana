@@ -1,0 +1,51 @@
+/* Malagana — tokens
+   Pilar 2 "Rojo vasito, noche negra": colores muestreados de sus fotos
+   (vaso rojo, neón, smiley, piso de ajedrez, póster de papel). */
+:root {
+  /* Color */
+  --noche: #0d0b0b;          /* negro del club */
+  --noche-2: #171313;        /* superficies sobre negro */
+  --noche-3: #231b1b;
+  --vasito: #d92a1f;         /* rojo vaso / pared del bar — solo en fondos y texto grande */
+  --vasito-hondo: #a8170f;   /* rojo sombra, hover */
+  --neon: #ff6a55;           /* rojo neón legible sobre negro (texto chico) */
+  --smiley: #f7cd1f;         /* amarillo smiley */
+  --crema: #fff1e3;          /* blanco cálido del neón */
+  --papel: #efebe5;          /* papel arrugado del Wanted */
+  --tinta: #141111;          /* tinta sobre papel */
+  --humo: #b9ada8;           /* texto secundario sobre negro (AA) */
+  --linea: rgba(255, 241, 227, 0.14);
+
+  /* Tipografía — Pilar 3 "Reglas de la casa" */
+  --f-cartel: 'Big Shoulders Display', 'Arial Narrow', Impact, sans-serif;
+  --f-texto: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-mano: 'Gochi Hand', 'Comic Sans MS', cursive;
+
+  --t-xs: 0.75rem;
+  --t-sm: 0.875rem;
+  --t-base: 1rem;
+  --t-md: 1.125rem;
+  --t-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --t-xl: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
+  --t-2xl: clamp(2.75rem, 1.6rem + 5vw, 5.5rem);
+  --t-mega: clamp(5rem, 2rem + 14vw, 15rem);
+
+  /* Espacio y retícula — ritmo de 8, como las losetas del piso */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-5: 3rem;
+  --s-6: 4.5rem;
+  --s-7: 7rem;
+  --gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --max: 1280px;
+  --header-h: 64px;
+
+  --radius: 4px;
+  --radius-pill: 999px;
+
+  /* Movimiento — Pilar 4 "Un lugar para aterrizar" */
+  --ease-aterriza: cubic-bezier(0.22, 1.4, 0.36, 1);
+  --ease-suave: cubic-bezier(0.25, 0.8, 0.25, 1);
+}
