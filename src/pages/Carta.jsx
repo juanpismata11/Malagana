@@ -68,7 +68,7 @@ export default function Carta() {
           initial={{ opacity: 0, y: -40, rotate: 5 }}
           animate={{ opacity: 1, y: 0, rotate: 2, transition: { type: 'spring', stiffness: 140, damping: 14, delay: 0.1 } }}
         >
-          <img src="/images/trago-smiley.jpg" alt="Vaso alto con hielo y un smiley amarillo flotando" width="545" height="710" />
+          <img src={import.meta.env.BASE_URL + 'images/trago-smiley.jpg'} alt="Vaso alto con hielo y un smiley amarillo flotando" width="545" height="710" />
         </motion.figure>
       </header>
 

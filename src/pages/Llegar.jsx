@@ -94,7 +94,7 @@ export default function Llegar() {
         </div>
         <Reveal as="figure" className={s.portal}>
           <img
-            src="/images/caballo-rojo.jpg"
+            src={import.meta.env.BASE_URL + 'images/caballo-rojo.jpg'}
             alt="Entrada de Malagana: caballo rojo de carrusel sobre piso de ajedrez y barra con luces rojas"
             loading="lazy"
           />

@@ -205,7 +205,7 @@ export default function Reservar() {
               </p>
               <figure className={s.oso}>
                 <img
-                  src="/images/oso-mascota.jpg"
+                  src={import.meta.env.BASE_URL + 'images/oso-mascota.jpg'}
                   alt="La botarga del oso de Malagana con un vaso rojo en la cabeza, frente a la barra roja"
                   width="507"
                   height="540"

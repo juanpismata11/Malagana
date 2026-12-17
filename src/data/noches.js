@@ -35,7 +35,7 @@ export const archivo = [
     id: 'ghostlyween',
     title: 'Ghostlyween',
     date: 'Sábado 31.10',
-    img: '/images/ghostlyween.jpg',
+    img: import.meta.env.BASE_URL + 'images/ghostlyween.jpg',
     alt: 'Póster de Ghostlyween: un oso con el cerebro a la vista, en blanco y negro',
     lines: [
       'Concurso de disfraces',

@@ -19,11 +19,11 @@ const reglas = [
 ]
 
 const lugar = [
-  { src: '/images/portal-smiley.jpg', alt: 'Portal redondo en una pared de zigzag con el neón de Malagana; adentro, un sillón rojo con cojines de smiley', cap: 'El portal. Del otro lado, el sillón con más fotos de León.', cls: 'g1' },
-  { src: '/images/caballo-rojo.jpg', alt: 'Caballo de carrusel rojo sobre piso de ajedrez blanco y negro', cap: 'Él no baila, pero nunca se va temprano.', cls: 'g2' },
-  { src: '/images/bola-disco.jpg', alt: 'Bola disco bajo luces moradas y una barra de luz roja', cap: 'La bola disco: patrimonio de la casa.', cls: 'g3' },
-  { src: '/images/trago-smiley.jpg', alt: 'Vaso alto con hielo y un smiley amarillo flotando', cap: 'Smile Highball. Sí, el smiley va adentro.', cls: 'g4' },
-  { src: '/images/burger-bunboy.jpg', alt: 'Hamburguesa con queso y papas sazonadas en charola roja junto a un vaso rojo', cap: 'BunBoy: porque bailar da hambre.', cls: 'g5' },
+  { src: import.meta.env.BASE_URL + 'images/portal-smiley.jpg', alt: 'Portal redondo en una pared de zigzag con el neón de Malagana; adentro, un sillón rojo con cojines de smiley', cap: 'El portal. Del otro lado, el sillón con más fotos de León.', cls: 'g1' },
+  { src: import.meta.env.BASE_URL + 'images/caballo-rojo.jpg', alt: 'Caballo de carrusel rojo sobre piso de ajedrez blanco y negro', cap: 'Él no baila, pero nunca se va temprano.', cls: 'g2' },
+  { src: import.meta.env.BASE_URL + 'images/bola-disco.jpg', alt: 'Bola disco bajo luces moradas y una barra de luz roja', cap: 'La bola disco: patrimonio de la casa.', cls: 'g3' },
+  { src: import.meta.env.BASE_URL + 'images/trago-smiley.jpg', alt: 'Vaso alto con hielo y un smiley amarillo flotando', cap: 'Smile Highball. Sí, el smiley va adentro.', cls: 'g4' },
+  { src: import.meta.env.BASE_URL + 'images/burger-bunboy.jpg', alt: 'Hamburguesa con queso y papas sazonadas en charola roja junto a un vaso rojo', cap: 'BunBoy: porque bailar da hambre.', cls: 'g5' },
 ]
 
 export default function Inicio() {
@@ -85,7 +85,7 @@ export default function Inicio() {
         >
           <span className={s.tape} aria-hidden="true" />
           <img
-            src="/images/neon-malagana-bengalas.jpg"
+            src={import.meta.env.BASE_URL + 'images/neon-malagana-bengalas.jpg'}
             alt="Una mesa celebra con bengalas bajo el neón rojo de Malagana"
             width="655"
             height="785"
@@ -110,7 +110,7 @@ export default function Inicio() {
           </Reveal>
           <Reveal as="figure" className={s.reglasPhoto} delay={0.1}>
             <img
-              src="/images/mesa-radio-flyer.jpg"
+              src={import.meta.env.BASE_URL + 'images/mesa-radio-flyer.jpg'}
               alt="Mesa hecha con un carrito Radio Flyer rojo, con vasos rojos, una lámpara y un servilletero con el smiley de Malagana"
               loading="lazy"
               width="550"
@@ -189,7 +189,7 @@ export default function Inicio() {
         <div className={`wrap ${s.wantedInner}`}>
           <Reveal as="figure" className={s.wantedPoster}>
             <img
-              src="/images/wanted-birthday.jpg"
+              src={import.meta.env.BASE_URL + 'images/wanted-birthday.jpg'}
               alt="Póster dibujado a mano: Wanted for Birthday Boy/Girl, un oso con gorro de fiesta. Reward: 150 shots"
               loading="lazy"
               width="506"
@@ -237,7 +237,7 @@ export default function Inicio() {
         </div>
         <Reveal as="figure" className={s.emergencia} delay={0.15}>
           <img
-            src="/images/in-case-of-emergency.jpg"
+            src={import.meta.env.BASE_URL + 'images/in-case-of-emergency.jpg'}
             alt="Caja roja de emergencia con la carita de Malagana adentro y la leyenda In case of emergency"
             loading="lazy"
             width="505"

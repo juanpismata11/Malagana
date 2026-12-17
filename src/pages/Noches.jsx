@@ -20,7 +20,7 @@ export default function Noches() {
   return (
     <Page>
       <header className={s.head}>
-        <img className={s.headImg} src="/images/bengalas-pista.jpg" alt="" aria-hidden="true" />
+        <img className={s.headImg} src={import.meta.env.BASE_URL + 'images/bengalas-pista.jpg'} alt="" aria-hidden="true" />
         <div className={`wrap ${s.headInner}`}>
           <p className="label">Noches</p>
           <h1 className={s.h1}>
@@ -112,13 +112,13 @@ export default function Noches() {
 
         <div className={s.teasers}>
           <Reveal as="figure" className={s.teaser}>
-            <img src="/images/palma-roja.jpg" alt="Sombra de una palma en negro sobre fondo rojo granulado" loading="lazy" />
+            <img src={import.meta.env.BASE_URL + 'images/palma-roja.jpg'} alt="Sombra de una palma en negro sobre fondo rojo granulado" loading="lazy" />
           </Reveal>
           <Reveal as="figure" className={s.teaser} delay={0.08}>
-            <img src="/images/esqueleto-rojo.jpg" alt="Radiografía de un esqueleto en negro sobre fondo rojo" loading="lazy" />
+            <img src={import.meta.env.BASE_URL + 'images/esqueleto-rojo.jpg'} alt="Radiografía de un esqueleto en negro sobre fondo rojo" loading="lazy" />
           </Reveal>
           <Reveal as="figure" className={s.teaser} delay={0.16}>
-            <img src="/images/glitch.jpg" alt="Imagen distorsionada en blanco y negro con destellos de luz" loading="lazy" />
+            <img src={import.meta.env.BASE_URL + 'images/glitch.jpg'} alt="Imagen distorsionada en blanco y negro con destellos de luz" loading="lazy" />
           </Reveal>
           <p className={`mano ${s.teaserCap}`}>Los teasers. Si ves rojo en tu feed, algo viene.</p>
         </div>
